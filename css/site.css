@@ -134,8 +134,9 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .banner img { aspect-ratio: 1900 / 440; object-fit: cover; }
 .team { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
 .member { padding: 28px; border: 1px solid var(--line); border-radius: 10px; background: var(--ground); }
-.member__mark { display: flex; align-items: center; justify-content: center; width: 56px; height: 56px; border-radius: 50%; background: var(--accent-tint); color: var(--accent-dark); font-family: var(--serif); font-size: 1.25rem; font-weight: 600; }
+.member__photo { display: block; width: 104px; height: 104px; border-radius: 50%; object-fit: cover; background: var(--accent-tint); }
 .member h3 { margin-top: 18px; }
+.nb { white-space: nowrap; }
 .member__role { margin-top: 6px; font-size: 1rem; color: var(--soft); }
 .member__focus { margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--line); font-weight: 600; }
 
